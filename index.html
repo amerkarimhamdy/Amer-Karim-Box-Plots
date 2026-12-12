@@ -78,7 +78,7 @@ function runSummary(){
       row('حد الشاذة الأسفل',f(s.lowerFence))+
       row('حد الشاذة الأعلى',f(s.upperFence))+
       row('القيم الشاذة',s.outliers.length? s.outliers.join(', ') : 'مفيش')+
-      row('طرفا الشاربين',f(s.whiskerLow)+' إلى '+f(s.whiskerHigh))+
+      row('طرفا الشاربين',f(s.whiskerLow)+' - '+f(s.whiskerHigh))+
       '</table>'+
       '<p class="big">الوسيط <span class="ltr">'+f(s.median)+'</span> والمدى الربيعي <span class="ltr">'+f(s.iqr)+'</span></p>';
   }catch(e){fail('sumout',e);}
